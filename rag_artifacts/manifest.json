@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-03-09T20:29:24",
+  "settings": {
+    "OLLAMA_URL": "http://localhost:11434",
+    "CHAT_MODEL": "llama3.1:8b",
+    "EMBED_MODEL": "embeddinggemma:latest",
+    "WORDS_PER_CHUNK": 300,
+    "OVERLAP_WORDS": 60,
+    "CHROMA_COLLECTION": "rag_demo",
+    "CHROMA_DISTANCE": "cosine"
+  },
+  "chunk_count": 887,
+  "embedding_dim": 768,
+  "corpus_fingerprint": "ff433582dd75a885fe7b0f98f9114dd19e562f98dae2c447a2cbc828fd081c80",
+  "docs": [
+    {
+      "title": "Moby-Dick",
+      "url": "https://www.gutenberg.org/files/2701/2701-0.txt",
+      "path": "corpus_jupyter\\Moby-Dick.txt",
+      "words": 212796,
+      "fingerprint": "Moby-Dick.txt|1256431|1773068320"
+    }
+  ]
+}
